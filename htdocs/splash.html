@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+
+    <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <link rel="stylesheet" href="lib/bootstrap-4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome-free-5.15.4-web/css/all.css">
+    <link href="css/login.css" rel="stylesheet" media="all" type="text/css">
+    <script src="lib/jquery-3.4.1.slim.min.js"></script>
+    <script src="lib/bootstrap-4.3.1/js/bootstrap.min.js"></script>
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Identification</title>
+
+
+    
+      </head>
+
+<!--
+
+DEFAULT NODOGSPLASH YAPPING:
+
+Content:
+        Nodogsplash (NDS), by default, serves this splash page (splash.html)
+        when a client device Captive Portal Detection (CPD) process
+        attempts to send a port 80 request to the Internet.
+
+        You may either embed css in this file or use a separate .css file
+        in the same directory as this file, as demonstrated here.
+
+        It should be noted when designing a custom splash page
+        that for security reasons many CPD implementations:
+                Immediately close the browser when the client has authenticated.
+                Prohibit the use of href links.
+                Prohibit downloading of external files
+                        (including .css and .js).
+                Prohibit the execution of javascript.
+
+Authentication:
+        A client is authenticated on submitting an HTTP form, method=get,
+        passing $authaction, $tok and $redir.
+
+        It is also possible to authenticate using an href link to
+        $authtarget but be aware that many device Captive Portal Detection
+        processes prohibit href links, so this method may not work with
+        all client devices.
+
+Available variables:
+        error_msg: $error_msg
+        gatewayname: $gatewayname
+        tok: $tok
+        redir: $redir
+        authaction: $authaction
+        denyaction: $denyaction
+        authtarget: $authtarget
+        clientip: $clientip
+        clientmac: $clientmac
+        clientupload: $clientupload
+        clientdownload: $clientdownload
+        gatewaymac: $gatewaymac
+        nclients: $nclients
+        maxclients: $maxclients
+        uptime: $uptime
+
+Additional variables for binauth that can be passed back via the HTTP GET,
+or appended to the query string of the authtarget link:
+        username
+        password
+-->
+
+  <body id="core:loginuserpass">
+       <div class="container h-100">
+     <div class="row h-100 justify-content-center align-items-center">
+       <div id="ULiege" class="col-xl-6 col-lg-8 col-md-10">
+        <div class="text-center">
+          <a href="#">
+           <img alt="Logo" id="logo" class="img-fluid" src="images/ulg_fake_logo.png">
+          </a>
+        </div>
+        <div id="loginBox">
+          <div id="loginTitle">Identification ULiège</div>
+          
+          <center>
+          <p style="color:red">PROJET ÉTUDIANT EN COURS - NE VOUS CONNECTEZ PAS AVEC VOS VRAIS IDENTIFIANTS!!!</p>
+        </center>
+
+          
+
+
+        <form id="loginForm" action="$authaction" method="get" spellcheck="false">
+
+            <div class="input-group mb-3">
+              <div class="input-group-prepend">
+                <span class="input-group-text border-0">
+                  <span class="fa fa-user"></span>
+                </span>
+              </div>
+
+              <!-- NODOGSPLASH VARIABLES -->
+              <input type="hidden" name="tok" value="$tok">
+              <input type="hidden" name="redir" value="$redir">
+
+
+              <input id="login-username" type="text" class="form-control shadow-none border-0" name="username" placeholder="Identifiant (expl: s123456)" value="" autocomplete="username"  autofocus  >
+
+            </div>
+
+            <div class="input-group mb-3">
+              <div class="input-group-prepend">
+                <span class="input-group-text border-0">
+                  <span class="fa fa-lock"></span>
+                </span>
+              </div>
+              <input id="login-password" type="password" class="form-control shadow-none border-0" name="password" placeholder="Mot de passe" >
+            </div>
+
+            <div class="form-group">
+              <button type="submit" class="btn btn-primary btn-lg btn-block border-0 shadow-none">Continuer</button>
+            </div>
+          </form>
+
+          <div id="loginInfo">
+
+                <div id="ok"><a href="#">Mot de passe oublié ?</a><br/>Si vous ne disposez pas de votre identifiant, <a href="#">consultez cette page</a>
+                </div>
+
+          </div>
+
+
+              </div>
+        <div id="copyright">Copyright © 2019 <a href="#">GESI</a> - <a href="#">Université de Liège</a>
+        </div>
+       </div>
+      </div>
+     </div>
+  </body>
+</html>
